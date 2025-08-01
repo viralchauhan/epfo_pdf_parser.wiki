@@ -1,5 +1,3 @@
-# Technical Documentation
-
 ## Project Structure
 
 ```
